@@ -672,7 +672,7 @@ export default function BoxTracker() {
       diag.push("👉 Abra o app publicado ou instale o PWA para receber alertas.");
       toast({ 
         title: "⚠️ Preview não suporta Push", 
-        description: "Abra o site publicado (opoesxpro.lovable.app) ou instale o PWA para receber notificações push.",
+        description: "Abra o site publicado (opcoesprox.com.br) ou instale o PWA para receber notificações push.",
         variant: "destructive",
       });
       return;

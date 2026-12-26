@@ -67,7 +67,7 @@ export default function InstallAppButton({ variant = 'header' }: { variant?: 'he
     } else {
       // No native prompt (likely iframe/preview) — open published URL directly
       // so the browser can trigger the install prompt there
-      const publishedUrl = 'https://opoesxpro.lovable.app';
+      const publishedUrl = 'https://opcoesprox.com.br';
       if (window.location.origin !== publishedUrl) {
         window.open(publishedUrl, '_blank');
       } else {
